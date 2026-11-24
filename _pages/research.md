@@ -49,8 +49,21 @@ My research is in natural resource economics, with a particular focus on the oce
 </article>
 
 <article class="paper" markdown="0">
-<h3 class="paper-title">Don’t Tax Discovery to Fund the High Seas Treaty</h3>
+<h3 class="paper-title">Don’t Tax Discovery: Funding the BBNJ Agreement without a Sales Royalty on Marine Genetic Resources</h3>
 <p class="paper-meta"><span class="paper-status">Under review</span></p>
+<details class="paper-abstract">
+<summary>Abstract</summary>
+<p>The Agreement on Biodiversity Beyond National Jurisdiction (BBNJ Agreement) sets new terms for the use of marine genetic resources: their digital sequence information (DSI) must be deposited in a public database, and their commercial use is supposed to fund conservation and benefit-sharing under the Agreement. The Conference of the Parties must now decide how to collect those payments. This paper analyzes that choice from a public finance perspective. The deposit requirement makes DSI a public good, non-rival and non-excludable in use. The firm that first commercializes a discovery captures only part of its value, while later users that build on the discovery are hard to trace. A sales royalty, the most discussed option, would therefore tax the firms providing a public good, not those who benefit from it. Evidence on marketed products and a new tabulation of patent citations show that little commercial activity draws on DSI from beyond national jurisdiction, so such a tax is unlikely to raise significant revenue, yet it may deter bioprospecting. Sales royalties would also add compliance costs and discourage firms from disclosing their use of DSI. The paper recommends that permanent funding come instead from the Parties, through assessed contributions or a fee tied to each Party’s aggregate activity. To support this, it also recommends that the Conference strengthen the traceability of DSI use. Above all, the Conference should aim to maximize the social value created by marine genetic resources, not simply the share captured for benefit-sharing.</p>
+</details>
+</article>
+
+<article class="paper" markdown="0">
+<h3 class="paper-title">Aggregation and the Measurement of Ecological Drawdown: Evidence from Fisheries</h3>
+<p class="paper-meta"><span class="paper-status">Under review</span></p>
+<details class="paper-abstract">
+<summary>Abstract</summary>
+<p>Is humanity living beyond the means of the biosphere? The Dasgupta Review answers with the Impact Inequality, comparing aggregate human demand to aggregate regeneration. In marine fisheries, biomass, harvest and regeneration are observed for several hundred assessed stocks, so the Impact Inequality can be decomposed to understand the influence of aggregation. For 2012 to 2016 the Impact Inequality implies recovery, since aggregate harvest was 0.93 of aggregate regeneration. However, 42 percent of stocks had declining biomass, and for every three tonnes gained in rebuilding stocks, two were lost in declining ones. Likewise, over three decades the Impact Inequality improved while the share of stocks below their target biomass rose from a third to a half. The ten largest stocks effectively determine the aggregate. Each discrepancy follows from aggregation itself: the aggregate cancels losses against gains, it is determined by the largest units, and it discards states in favor of flows. In practice, weighting does not change the interpretation, since tonne and dollar weights show the same recovery trend, whereas a simple count of stocks does not. I argue that drawdown should be reported as the vector of stock states and flows, or, where a single number is needed, as a gap index, the mean shortfall of biomass below target.</p>
+</details>
 </article>
 
 ## Work in progress
